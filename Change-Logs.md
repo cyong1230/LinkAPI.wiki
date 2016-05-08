@@ -1,4 +1,3 @@
-# Change logs:
 ## v0.8:
 -Support entity recognition using CRFsuite and CRF++ models
 -Able to label API accurately (cross check with next word)
